@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enoteca Ristorante Coldai · Pecol, Val di Zoldo · Tra Civetta e Pelmo</title>
+<meta name="description" content="Enoteca Ristorante Coldai a Pecol, Val di Zoldo: cucina zoldana dal 1990, cantina interrata con oltre 200 etichette, terrazza con vista sul Civetta.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4f4f1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--snow:#f4f4f1;--rock:#d9d6cf;--stone:#8a877f;--ink:#1b1c1e;--cai:#c8102e;--cellar:#140d0e;--wine:#7a1426;--wine2:#b23a48;--gold:#d9b26f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--snow);color:var(--ink);font:400 1rem/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 2.6rem);margin-inline:auto}
+.sign{font:500 .78rem/1 Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.6rem}
+.sign::before{content:"";width:22px;height:12px;background:linear-gradient(var(--cai) 0 33%,#fff 33% 66%,var(--cai) 66%);border:1px solid rgba(0,0,0,.08)}
+h1,h2{font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+h2 i,h1 i{font-family:"Libre Caslon Text",serif;font-weight:400;text-transform:none;font-style:italic;letter-spacing:0}
+.demo{background:var(--ink);color:#cfcfcb;font-size:.74rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:#fff;font-weight:600}
+@media(max-width:620px){.demo .l{display:none}}
+@media(min-width:621px){.demo .s{display:none}}
+header{position:sticky;top:0;z-index:50;background:rgba(244,244,241,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rock)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:62px;gap:1rem}
+.brand{text-decoration:none;font:600 1.2rem Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.brand small{font:italic 400 .85rem "Libre Caslon Text",serif;letter-spacing:0;text-transform:none;color:var(--stone);margin-left:.5rem}
+.hr{display:flex;align-items:center;gap:.8rem}
+.lang{display:flex;border:1px solid var(--rock);border-radius:4px;overflow:hidden}
+.lang button{border:0;background:none;font:500 .74rem Oswald,sans-serif;letter-spacing:.12em;padding:.45rem .65rem;cursor:pointer;color:var(--stone)}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.call{display:inline-flex;align-items:center;gap:.5rem;background:var(--cai);color:#fff;text-decoration:none;font:500 .85rem Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:.6rem 1rem;border-radius:4px}
+.call svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:560px){.call span,.brand small{display:none}.call{padding:.6rem}}
+/* altimetro */
+.alt{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;align-items:center;gap:.5rem;font:500 .7rem Oswald,sans-serif;letter-spacing:.1em;color:var(--stone);mix-blend-mode:difference;color:#fff}
+.alt .bar{width:2px;height:180px;background:rgba(255,255,255,.35);position:relative}
+.alt .pin{position:absolute;left:50%;width:10px;height:10px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);top:0}
+.alt b{font-weight:600;font-size:.9rem}
+@media(max-width:900px){.alt{display:none}}
+/* hero */
+.hero{position:relative;height:min(88vh,820px);min-height:520px;color:#fff;overflow:hidden;background:#3a4550 url(assets/hero.jpg) center/cover}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.6))}
+.hero .in{position:absolute;inset:auto 0 0;z-index:2;padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+.hero .sign{color:#fff}
+.hero h1{font-size:clamp(3.2rem,10vw,8.5rem);margin:1rem 0 .8rem}
+.hero p{max-width:34rem;font-size:1.08rem;color:#f1f1ee}
+.peak{position:absolute;right:clamp(1.3rem,4vw,3rem);top:2rem;z-index:2;text-align:right;font:500 .78rem Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.peak b{display:block;font-size:2rem;letter-spacing:.02em}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font:500 .9rem Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:.95rem 1.4rem;border-radius:4px;transition:background .2s,color .2s}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+.btn.r{background:var(--cai);color:#fff}.btn.r:hover{background:#a50d26}
+.btn.w{border:1.5px solid #fff;color:#fff}.btn.w:hover{background:#fff;color:var(--ink)}
+.btn.k{background:var(--ink);color:#fff}.btn.k:hover{background:var(--cai)}
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+.h2{font-size:clamp(2.4rem,6vw,4.6rem);margin:.9rem 0 1.1rem}
+.lead{color:#55534e;font-size:1.06rem;max-width:36rem}
+/* calendario */
+.cal{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:2.2rem}
+.m{border-radius:4px;padding:.9rem .2rem;text-align:center;font:500 .85rem Oswald,sans-serif;letter-spacing:.08em;background:#fff;border:1px solid var(--rock)}
+.m small{display:block;font:400 .66rem Inter,sans-serif;letter-spacing:0;color:var(--stone);margin-top:.25rem}
+.m.off{background:repeating-linear-gradient(135deg,#ecebe6 0 6px,#e2e0d9 6px 12px);color:var(--stone)}
+.m.now{outline:2px solid var(--cai);outline-offset:2px}
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-top:1.6rem;padding:1.2rem 1.4rem;background:#fff;border-left:4px solid var(--cai)}
+.today b{font:500 1.15rem Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.today span{color:#55534e;font-size:.95rem}
+@media(max-width:700px){.cal{grid-template-columns:repeat(6,1fr)}}
+/* due stagioni */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.4rem}
+.card{position:relative;min-height:440px;border-radius:6px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;background:#333}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.72))}
+.card .t{position:relative;z-index:2;padding:1.8rem}
+.card h3{font:500 1.9rem Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.card p{color:#eee;max-width:26rem}
+@media(max-width:800px){.two{grid-template-columns:1fr}.card{min-height:360px}}
+/* piatti */
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.4rem}
+.dish figure{aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:var(--rock)}
+.dish img{width:100%;height:100%;object-fit:cover}
+.dish h3{font:500 1.3rem Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-top:1rem}
+.dish p{color:#55534e;font-size:.95rem}
+.note{margin-top:1.8rem;font-size:.9rem;color:#55534e}
+@media(max-width:800px){.dishes{grid-template-columns:1fr 1fr}.dish:last-child{grid-column:span 2}.dish:last-child figure{aspect-ratio:16/9}}
+/* discesa in cantina */
+.descent{height:140px;background:linear-gradient(180deg,var(--snow),var(--cellar))}
+.cellar{background:var(--cellar);color:#efe6e2}
+.cellar .sign{color:var(--gold)}
+.cellar .h2 i{color:var(--wine2)}
+.cellar .lead{color:#c9b9b4}
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.cg .ph{border-radius:6px;overflow:hidden;aspect-ratio:4/5;background:#2a1a1c}
+.cg .ph img{width:100%;height:100%;object-fit:cover}
+.count{display:flex;align-items:baseline;gap:1rem;margin:2rem 0 1rem}
+.count b{font:600 clamp(4.5rem,11vw,8rem)/.9 Oswald,sans-serif;color:var(--wine2)}
+.count span{font:italic 1.2rem "Libre Caslon Text",serif;color:#efe6e2}
+.facts{list-style:none;border-top:1px solid rgba(239,230,226,.15);margin-top:1.4rem}
+.facts li{padding:.85rem 0;border-bottom:1px solid rgba(239,230,226,.15);display:flex;justify-content:space-between;gap:1rem}
+.facts li span{color:#c9b9b4}
+@media(max-width:860px){.cg{grid-template-columns:1fr}.cg .ph{aspect-ratio:4/3}}
+/* voti */
+.rev{background:var(--cellar);color:#efe6e2;padding-top:0}
+.scores{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:1rem}
+.sc{border:1px solid rgba(239,230,226,.18);border-radius:6px;padding:1.6rem}
+.sc b{display:block;font:600 3rem/1 Oswald,sans-serif}
+.sc span{color:#c9b9b4;font-size:.9rem}
+.sc ul{list-style:none;display:grid;gap:.5rem;margin-top:.4rem}
+.sc li::before{content:"— ";color:var(--wine2)}
+@media(max-width:800px){.scores{grid-template-columns:1fr 1fr}.sc:last-child{grid-column:span 2}}
+/* dove */
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.contacts{display:grid;gap:.7rem;margin-top:1.6rem}
+.contacts a{display:flex;gap:.9rem;align-items:center;text-decoration:none;padding:1rem 1.1rem;background:#fff;border:1px solid var(--rock);border-radius:6px;overflow-wrap:anywhere}
+.contacts a:hover{border-color:var(--cai)}
+.contacts svg{width:20px;height:20px;fill:none;stroke:var(--cai);stroke-width:1.8;flex:none}
+.contacts small{display:block;font:500 .7rem Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--stone)}
+.map{border-radius:6px;overflow:hidden;min-height:400px;background:var(--rock)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;filter:grayscale(.3)}
+@media(max-width:860px){.dg{grid-template-columns:1fr}.map,.map iframe{min-height:320px}}
+footer{background:var(--ink);color:#a9a8a3;font-size:.85rem;padding:2.6rem 0 6.5rem}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1.3fr 1fr;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem 0;color:#fff;text-decoration:none;font:500 .85rem Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.mbar a:first-child{background:var(--cai)}
+.mbar svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:860px){.mbar{display:grid}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Anteprima proposta da <b>Carlo Popescu</b><span class="l"> · non è il sito ufficiale di Enoteca Ristorante Coldai</span><span class="s"> · non ufficiale</span></div>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top">Coldai<small>enoteca · ristorante</small></a>
+    <div class="hr">
+      <div class="lang" role="group" aria-label="Lingua / Language"><button data-l="it" aria-pressed="true">IT</button><button data-l="en" aria-pressed="false">EN</button></div>
+      <a class="call" href="tel:+390437789126"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-i="call">Prenota</span></a>
+    </div>
+  </div>
+</header>
+<div class="alt" aria-hidden="true"><span>VETTA</span><div class="bar"><span class="pin" id="pin"></span></div><span>CANTINA</span><b id="alt">3168 m</b></div>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <video id="hv" muted playsinline loop preload="none" poster="assets/hero.jpg" aria-hidden="true"></video>
+  <div class="peak"><b>3168 m</b><span data-i="peak">Monte Pelmo, da Pecol</span></div>
+  <div class="wrap in">
+    <span class="sign" data-i="h_s">Pecol · Val di Zoldo · dal 1990</span>
+    <h1 data-i="h1">Tra Civetta e Pelmo, <i>sopra la cantina.</i></h1>
+    <p data-i="h_p">La cucina della Val di Zoldo, una famiglia che vi accoglie dal 1990 e, sotto terra, oltre 200 etichette di vino. D'estate in terrazza davanti alla montagna, d'inverno al caldo dopo le piste.</p>
+    <div class="btns"><a class="btn r" href="tel:+390437789126"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-i="b1">Prenota un tavolo</span></a><a class="btn w" href="#aperti" data-i="b2">Siete aperti?</a></div>
+  </div>
+</section>
+
+<section id="aperti">
+  <div class="wrap">
+    <div class="rv"><span class="sign" data-i="o_s">Calendario</span><h2 class="h2" data-i="o_h">Aperti quasi tutto l'anno. <i>Tranne quando riposa la montagna.</i></h2>
+    <p class="lead" data-i="o_p">Chiudiamo a giugno e a novembre, tra una stagione e l'altra. Il giorno di riposo è il giovedì.</p></div>
+    <div class="cal rv" id="cal"></div>
+    <div class="today rv"><b id="tdy">&nbsp;</b><span data-i="o_n">Dalle 10:30 a mezzanotte. Si cena su due turni e c'è spesso pieno: meglio telefonare per prenotare.</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="sign" data-i="s_s">Due stagioni</span><h2 class="h2" data-i="s_h">Terrazza o sala, <i>la Civetta è sempre lì.</i></h2></div>
+    <div class="two">
+      <div class="card rv"><img src="assets/own/aperitivo-dehors.jpg" alt="Aperitivo sul tavolo all'aperto del Coldai" loading="lazy"><div class="t"><span class="sign" style="color:#fff" data-i="e_s">Estate</span><h3 data-i="e_h">La terrazza</h3><p data-i="e_p">Un calice all'aperto con la parete del Civetta davanti, prima o dopo un'escursione.</p></div></div>
+      <div class="card rv"><img src="assets/own/sala-legno.jpg" alt="La sala in legno chiaro del Coldai" loading="lazy"><div class="t"><span class="sign" style="color:#fff" data-i="w_s">Inverno</span><h3 data-i="w_h">La sala</h3><p data-i="w_p">Legno, poca gente per volta e i tavoli ben distanziati: il posto dove fermarsi dopo le piste.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff" id="cucina">
+  <div class="wrap">
+    <div class="rv"><span class="sign" data-i="k_s">La cucina</span><h2 class="h2" data-i="k_h">Zoldana, <i>con qualche idea nuova.</i></h2><p class="lead" data-i="k_p">I piatti della tradizione di valle, rivisti con mano leggera. Anche senza glutine e senza lattosio, su richiesta.</p></div>
+    <div class="dishes">
+      <article class="dish rv"><figure><img src="assets/own/pappardelle-cervo.jpg" alt="Pappardelle al ragù di cervo" loading="lazy"></figure><h3 data-i="d1">Pappardelle al ragù di cervo</h3><p data-i="d1p">Il piatto che quasi tutti ordinano almeno una volta.</p></article>
+      <article class="dish rv"><figure><img src="assets/own/rotolo-coniglio-pistacchi.jpg" alt="Rotolo di coniglio con pancetta e pistacchi" loading="lazy"></figure><h3 data-i="d2">Rotolo di coniglio</h3><p data-i="d2p">Con pancetta e pistacchi.</p></article>
+      <article class="dish rv"><figure><img src="assets/own/uovo-camicia-funghi.jpg" alt="Ovetto in camicia con funghi e olio al tartufo" loading="lazy"></figure><h3 data-i="d3">Ovetto in camicia</h3><p data-i="d3p">Funghi del bosco e olio al tartufo.</p></article>
+    </div>
+    <p class="note rv" data-i="k_n">Foto scattate dagli ospiti. Il menu cambia con le stagioni: tirtlan, canederli, polenta e formaggio fuso, e d'autunno porcini e gialletti.</p>
+  </div>
+</section>
+
+<div class="descent" aria-hidden="true"></div>
+<section class="cellar" id="cantina">
+  <div class="wrap cg">
+    <div class="rv">
+      <span class="sign" data-i="c_s">− 1 · La cantina</span>
+      <h2 class="h2" data-i="c_h">Scendete con noi, <i>il vino è qui sotto.</i></h2>
+      <p class="lead" data-i="c_p">Sotto il ristorante c'è la nostra cantina interrata: è il cuore dell'enoteca, ed è da qui che parte ogni abbinamento.</p>
+      <div class="count"><b id="cnt">200</b><span data-i="c_c">e più etichette</span></div>
+      <ul class="facts">
+        <li><b data-i="f1">Degustazioni</b><span data-i="f1s">d'inverno, in enoteca</span></li>
+        <li><b data-i="f2">I consigli di Gianna</b><span data-i="f2s">ditele cosa mangiate</span></li><li><b data-i="f3">Bottiglia o calice</b><span data-i="f3s">si sceglie anche al bicchiere</span></li>
+        
+      </ul>
+    </div>
+    <div class="ph rv"><img src="assets/cantina.jpg" alt="La cantina con gli scaffali di bottiglie" loading="lazy"></div>
+  </div>
+</section>
+<section class="rev">
+  <div class="wrap">
+    <div class="scores">
+      <div class="sc rv"><b>4,6</b><span>Google · 636 <span data-i="r_n">recensioni</span></span></div>
+      <div class="sc rv"><b>4,6</b><span>Tripadvisor · 355 <span data-i="r_n2">recensioni</span></span></div>
+      <div class="sc rv"><span data-i="r_t">Quello che gli ospiti ripetono:</span><ul><li data-i="r1">da anni un punto di riferimento a Pecol</li><li data-i="r2">Gianna sa consigliare il vino giusto</li><li data-i="r3">pieno ogni sera: si prenota</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="dove">
+  <div class="wrap dg">
+    <div class="rv">
+      <span class="sign" data-i="w_s2">Dove siamo</span>
+      <h2 class="h2" data-i="w_h2">Pecol, <i>Val di Zoldo.</i></h2>
+      <p class="lead">Via Pecol 63, 32012 Val di Zoldo (BL)</p>
+      <div class="contacts">
+        <a href="tel:+390437789126"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small data-i="t1">Telefono</small>0437 789126</span></a>
+        <a href="mailto:enotecacoldai@virgilio.it"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><small>Email</small>enotecacoldai@virgilio.it</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Enoteca+Coldai+Via+Pecol+63+Val+di+Zoldo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small data-i="t3">Indicazioni</small><span data-i="t3s">Apri il percorso in Google Maps</span></span></a>
+      </div>
+    </div>
+    <div class="map rv"><iframe title="Mappa" loading="lazy" src="https://maps.google.com/maps?q=Enoteca%20Coldai%2C%20Via%20Pecol%2063%2C%20Val%20di%20Zoldo&amp;z=13&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Enoteca Ristorante Coldai · Via Pecol 63, 32012 Val di Zoldo (BL) · 0437 789126</p><p style="margin-top:.5rem;opacity:.8" data-i="ft">Anteprima realizzata da Carlo Popescu come proposta. Voti dalle piattaforme pubbliche (dicembre 2026). Foto del locale prese da TripAdvisor e Visit Dolomiti Bellunesi; video e altre immagini da archivi gratuiti.</p></div></footer>
+<nav class="mbar" aria-label="Azioni rapide">
+  <a href="tel:+390437789126"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-i="mb1">Prenota</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Enoteca+Coldai+Via+Pecol+63+Val+di+Zoldo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i="mb2">Mappa</span></a>
+</nav>
+<script>
+(function(){
+var EN={call:"Book",peak:"Monte Pelmo, from Pecol",h_s:"Pecol · Val di Zoldo · since 1990",h1:'Between Civetta and Pelmo, <i>above the cellar.</i>',h_p:"Val di Zoldo cooking, a family welcoming you since 1990 and, underground, more than 200 wine labels. In summer on the terrace facing the mountain, in winter warm after the slopes.",b1:"Book a table",b2:"Are you open?",o_s:"Calendar",o_h:'Open almost all year. <i>Except when the mountain rests.</i>',o_p:"We close in June and November, between seasons. Our day off is Thursday.",o_n:"From 10:30 to midnight. Dinner runs in two sittings and it is often full: please call to book.",s_s:"Two seasons",s_h:'Terrace or dining room, <i>the Civetta is always there.</i>',e_s:"Summer",e_h:"The terrace",e_p:"A glass outdoors facing the Civetta wall, before or after a hike.",w_s:"Winter",w_h:"The dining room",w_p:"Wood, few tables at a time, well spaced: the place to stop after the slopes.",k_s:"The kitchen",k_h:'Zoldo tradition, <i>with a few new ideas.</i>',k_p:"Valley dishes, revisited with a light hand. Gluten-free and lactose-free on request.",d1:"Pappardelle with venison ragù",d1p:"The dish almost everyone orders at least once.",d2:"Rabbit roll",d2p:"With pancetta and pistachios.",d3:"Poached egg",d3p:"Wild mushrooms and truffle oil.",k_n:"Photos taken by guests. The menu changes with the seasons: tirtlan, canederli, polenta with melted cheese, and porcini in autumn.",c_s:"− 1 · The cellar",c_h:'Come down with us, <i>the wine is right below.</i>',c_p:"Under the restaurant is our underground cellar: the heart of the enoteca, where every pairing begins.",c_c:"labels and counting",f1:"Tastings",f1s:"in winter, at the enoteca",f2:"Gianna's advice",f2s:"tell her what you're eating",f3:"Bottle or glass",f3s:"also by the glass",r_n:"reviews",r_n2:"reviews",r_t:"What guests keep saying:",r1:"a landmark in Pecol for years",r2:"Gianna knows the right wine",r3:"full every night: book ahead",w_s2:"Where we are",w_h2:'Pecol, <i>Val di Zoldo.</i>',t1:"Phone",t3:"Directions",t3s:"Open the route in Google Maps",ft:"Preview made by Carlo Popescu as a proposal. Ratings from public platforms (December 2026). Photos of the restaurant from TripAdvisor and Visit Dolomiti Bellunesi; video and other images from free archives.",mb1:"Book",mb2:"Map"};
+var IT={};document.querySelectorAll("[data-i]").forEach(function(e){IT[e.dataset.i]=e.innerHTML});var T={it:IT,en:EN},L="it";
+var MI={it:["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
+var o={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",month:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});
+var mon=+o.month-1,wd=o.weekday,h=(+o.hour%24)+(+o.minute)/60;
+function render(){var s="",w=L==="it"?{c:"chiuso",o:"aperto"}:{c:"closed",o:"open"};
+for(var i=0;i<12;i++){var off=i===5||i===10;s+='<div class="m'+(off?" off":"")+(i===mon?" now":"")+'">'+MI[L][i]+'<small>'+(off?w.c:w.o)+'</small></div>'}
+document.getElementById("cal").innerHTML=s;
+var closedM=mon===5||mon===10,thu=wd==="Thu",end=24,t;
+if(L==="it")t=closedM?"Questo mese siamo chiusi":thu?"Oggi è giovedì, giorno di riposo":(h>=10.5&&h<end?"Oggi siamo aperti":"Oggi apriamo alle 10:30");
+else t=closedM?"Closed this month":thu?"Today is Thursday, our day off":(h>=10.5&&h<end?"Open today":"Today we open at 10:30");
+document.getElementById("tdy").textContent=t}
+function setL(l){L=l;var d=T[l];document.querySelectorAll("[data-i]").forEach(function(e){if(d[e.dataset.i]!=null)e.innerHTML=d[e.dataset.i]});document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});render()}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});
+setL((navigator.language||"it").slice(0,2)==="it"?"it":"en");
+var pin=document.getElementById("pin"),alt=document.getElementById("alt"),cel=document.getElementById("cantina");
+function onS(){var max=document.documentElement.scrollHeight-innerHeight,p=Math.min(1,scrollY/max);pin.style.top=(p*100)+"%";var cy=cel.getBoundingClientRect().top+scrollY-innerHeight/2;var m=scrollY<cy?Math.round(3168-(3168-1400)*(scrollY/cy)):-3;alt.textContent=(m<0?"− 3 m":m+" m")}
+addEventListener("scroll",onS,{passive:true});onS();
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+var v=document.getElementById("hv"),c=navigator.connection||{};
+if(!(c.saveData||/2g/.test(c.effectiveType||"")||matchMedia("(prefers-reduced-motion:reduce)").matches)){v.src=innerWidth<700?"assets/hero-m.mp4":"assets/hero.mp4";v.play().catch(function(){})}
+})();
+</script>
+</body>
+</html>
