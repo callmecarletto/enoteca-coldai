@@ -1,0 +1,24 @@
+Foto pubbliche del locale. Uso solo per anteprima proposta alla titolare; da sostituire con foto fornite dal locale.
+Ridimensionate a max 1600px (alcune sono piccole in origine: sala-sera 640px, esterno-notte 1600px, menu 853px).
+
+Da TripAdvisor "Enoteca Coldai", Zoldo Alto (d1925447), foto del locale e dei viaggiatori:
+https://www.tripadvisor.it/Restaurant_Review-g1026435-d1925447-Reviews-Enoteca_Coldai-Zoldo_Alto_Val_di_Zoldo_Province_of_Belluno_Veneto.html
+  sala-sera.jpg                 - sala con boiserie scura, lanterne, quadri, tovaglie bianche
+  sala-quadri.jpg               - sala con pareti bianche, quadri di papaveri e girasoli, lanterne
+  esterno-notte-via-pecol.jpg   - il locale di sera su via Pecol, insegna e dehors illuminati
+  aperitivo-dehors.jpg          - spritz bianco, calice e patatine sul tavolo all'aperto
+  dolci-calici-rosso.jpg        - due dolci con zucchero a velo e due calici di rosso
+  pappardelle-cervo.jpg         - pappardelle al ragu' (cervo)
+  rotolo-coniglio-pistacchi.jpg - rotolo di coniglio con pancetta e pistacchi
+  uovo-camicia-funghi.jpg       - uovo in camicia con funghi e olio al tartufo
+  antipasto-pancetta.jpg        - antipasto con pancetta e verdure
+  pappardelle-funghi.jpg        - pappardelle ai porcini
+  funghi-crostini.jpg           - funghi trifolati con crostini
+  brasato.jpg                   - brasato con salsa, calice di rosso
+  tartare-fiori.jpg             - tartare con fiori eduli e porcini
+  carpaccio-funghi.jpg          - carpaccio con funghi e insalata
+  menu-la-cucina-propone.jpg    - menu "La cucina propone..." (foto di qualche anno fa)
+
+Da Visit Dolomiti Bellunesi, scheda "Enoteca Ristorante Coldai":
+https://visitdolomitibellunesi.com/en/pois/enoteca-ristorante-coldai
+  sala-legno.jpg                - sala in legno chiaro con porta ad arco e stube (800px)

@@ -1,0 +1,13 @@
+Crediti asset stock (Pexels License: uso libero, attribuzione non obbligatoria)
+
+hero.mp4 / hero-m.mp4 / hero.jpg - Monte Pelmo al tramonto con nuvole rosate (enrosadira), abeti in controluce
+  Il Pelmo e' la montagna di fronte a Pecol, gemella del Civetta. Pexels video 40854510 - https://www.pexels.com/video/dramatic-sunset-over-monte-pelmo-mountain-40854510/
+cantina.jpg  - Cantina con volte ad arco in pietra e botti, luce calda - Pexels 19772194 - https://www.pexels.com/photo/19772194/
+calice.jpg   - Calice di rosso su tavolo di legno, prato e montagne - Pexels 20053977 - https://www.pexels.com/photo/20053977/
+cervo.jpg    - Tagliatelle al ragu' in piatto bianco - Pexels 36223320 - https://www.pexels.com/photo/36223320/
+guancia.jpg  - Brasato di manzo con crema di zucca - Pexels 41085655 - https://www.pexels.com/photo/41085655/
+sorbetto.jpg - Sorbetto al limone in coppa, fondo scuro - Pexels 28376175 - https://www.pexels.com/photo/28376175/
+neve.jpg     - Sciatori su pista con vetta dolomitica - Pexels 30091840 - https://www.pexels.com/photo/30091840/
+lago.jpg     - Lago alpino tra prati e Dolomiti (NON e' il lago Coldai: foto libera del Coldai non trovata) - Pexels 10487617 - https://www.pexels.com/photo/10487617/
+
+Le foto in assets/own/ sono del locale: vedi own/SOURCE.txt
